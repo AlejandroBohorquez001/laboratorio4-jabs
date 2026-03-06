@@ -7,9 +7,9 @@ function encriptar(){
     document.getElementById("rta").innerHTML="Respuesta: " + textoe;
 
     e=Number(document.getElementById("valore").value);
-    document.getElementById("rta").innerHTML=document.getElementById("rta").innerHTML + "<br> Valor E: " + e;
+    document.getElementById("rta").innerHTML=document.getElementById("rta").innerHTML + "<br> El valor de E es: " + e;
 
     n=Number(document.getElementById("valorn").value);
-    document.getElementById("rta").innerHTML=document.getElementById("rta").innerHTML + "<br> Valor N: " + n;
+    document.getElementById("rta").innerHTML=document.getElementById("rta").innerHTML + "<br> EL valor de N es: " + n;
 
 }
